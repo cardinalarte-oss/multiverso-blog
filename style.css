@@ -40,3 +40,6 @@ h2,h3{font-family:var(--display);line-height:1.15;text-wrap:balance}
 footer{border-top:1px solid var(--line);margin-top:56px;padding:28px 0 40px;color:var(--muted);font-family:var(--ui);font-size:.82rem;text-align:center}
 :focus-visible{outline:2px solid var(--accent);outline-offset:3px}
 @media(max-width:720px){.feature{grid-template-columns:1fr}.masthead{padding:36px 0 28px}}
+
+figure{margin:1.8rem 0}
+figure img{display:block;width:100%;height:auto;border-radius:6px}
