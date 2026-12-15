@@ -86,3 +86,5 @@ body{overflow-x:hidden}
 .cm-link{font-family:var(--ui);font-size:.82rem;background:none;border:0;padding:0;margin-top:6px;color:var(--muted);text-decoration:underline;cursor:pointer}
 .cm-row .cm-link{margin-top:0}
 .cm-count{font-family:var(--ui);font-size:.78rem;color:var(--muted);margin-left:auto}
+.series{margin-top:46px}
+.series:first-of-type{margin-top:34px}
