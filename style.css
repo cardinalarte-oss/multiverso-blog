@@ -105,3 +105,5 @@ body{overflow-x:hidden}
 .col .more{font-family:var(--ui);font-size:.82rem;color:var(--accent);text-decoration:none}
 @media(max-width:960px){.home2{grid-template-columns:1fr}}
 @media(max-width:560px){.home2 .block.main .grid{grid-template-columns:1fr}.side{grid-template-columns:1fr}}
+
+.home2 .block.main .sec{margin-top:18px;justify-content:flex-end}
