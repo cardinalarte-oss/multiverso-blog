@@ -107,3 +107,7 @@ body{overflow-x:hidden}
 @media(max-width:560px){.home2 .block.main .grid{grid-template-columns:1fr}.side{grid-template-columns:1fr}}
 
 .home2 .block.main .sec{margin-top:18px;justify-content:flex-end}
+
+/* logótipo no cabeçalho */
+.brand{display:block;line-height:0}
+img.logo{height:52px;width:auto;max-width:100%;display:block}
