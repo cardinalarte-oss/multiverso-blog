@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="Ruído da melhor estrela do campo">
+<rect width="1000" height="520" fill="#151a30"/>
+<line x1="70" y1="287" x2="930" y2="287" stroke="#8a93b8" stroke-dasharray="6 6"/>
+<rect x="70" y="287" width="860" height="38" fill="#ffd400" opacity="0.25"/>
+<text x="80" y="317" font-family="Arial" font-size="24" fill="#ffd400">descida do trânsito: 2,8%</text>
+<polyline points="70,313 83,280 96,264 109,276 121,317 134,299 147,275 160,261 173,271 186,329 198,285 211,238 224,295 237,304 250,293 263,280 275,302 288,248 301,279 314,305 327,306 340,283 352,270 365,255 378,303 391,313 404,321 417,258 429,293 442,70 455,70 468,314 481,219 494,301 506,310 519,279 532,262 545,319 558,301 571,299 583,285 596,284 609,336 622,289 635,292 648,279 660,256 673,299 686,227 699,289 712,250 725,344 737,303 750,305 763,338 776,312 789,267 802,294 814,336 827,70 840,70 853,70 866,70 879,254 891,363 904,70 917,76 930,336" fill="none" stroke="#7fd4ff" stroke-width="3"/>
+<text x="70" y="45" font-family="Arial" font-size="28" font-weight="700" fill="#eef">Melhor estrela do campo, TrES-3 (2018): o ruído tem o tamanho do sinal</text>
+<text x="70" y="500" font-family="Arial" font-size="22" fill="#aab">03:15 UT</text>
+<text x="840" y="500" font-family="Arial" font-size="22" fill="#aab">06:36 UT</text></svg>
