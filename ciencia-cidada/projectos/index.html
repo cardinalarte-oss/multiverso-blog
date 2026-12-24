@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ciência cidadã — projectos onde podes ajudar — Multiverso</title>
+<meta name="description" content="Projectos de astronomia onde pessoas leigas podem ajudar a sério: exoplanetas, galáxias do Webb, alertas do Rubin e esferas de Dyson. O que fazes, quanto demora e porque importa.">
+<link rel="canonical" href="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/">
+<meta property="og:title" content="Ciência cidadã — projectos onde podes ajudar"><meta property="og:description" content="Nove projectos de astronomia explicados para leigos, com estado verificado a 24 de Dezembro de 2026."><meta property="og:type" content="website"><meta property="og:site_name" content="Multiverso"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/">
+<meta name="theme-color" content="#080c16"><link rel="icon" type="image/svg+xml" href="../../assets/logo-simbolo.svg">
+<link rel="alternate" type="application/rss+xml" title="Multiverso" href="../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../style.css">
+<style>
+.proj{display:grid;grid-template-columns:320px 1fr;gap:1.2rem;border:1px solid #22304f;border-radius:14px;padding:1rem;margin:1rem 0;background:#0b1226}
+.proj svg{width:100%;height:auto;border-radius:10px}
+.estado{display:inline-block;background:#ffd166;color:#101a33;font:600 .78rem Inter,sans-serif;padding:.15rem .6rem;border-radius:99px}
+.tempo{opacity:.8;font-size:.92rem} .btn{display:inline-block;margin-top:.6rem;font:600 .95rem Inter,sans-serif}
+.filtros button{margin:.2rem;padding:.45rem .9rem;border-radius:99px;border:1px solid #3a4d78;background:transparent;color:inherit;cursor:pointer;font:600 .9rem Inter,sans-serif}
+.filtros button.on{background:#ffd166;color:#101a33}
+details{margin:.4rem 0} summary{cursor:pointer;font:600 .92rem Inter,sans-serif}
+.noticias{border-left:4px solid #ffd166;padding:.4rem 1rem;margin:1.4rem 0}
+.quiz{border:1px solid #22304f;border-radius:14px;padding:1rem;margin:1.4rem 0;background:#0b1226}
+.quiz button{display:block;margin:.35rem 0;padding:.5rem .9rem;border-radius:10px;border:1px solid #3a4d78;background:transparent;color:inherit;cursor:pointer;text-align:left}
+@media(max-width:720px){.proj{grid-template-columns:1fr}}
+</style></head><body>
+<header class="bar wrap"><a class="brand" href="../../"><img class="logo" src="../../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../../exoplanetas/">Exoplanetas</a><a href="../">Ciência cidadã</a><a href="../../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../../singularidade-ia/">Singularidade da IA</a><a href="../../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
+<main class="wrap">
+<div class="masthead"><div class="kicker">Ciência cidadã</div><h1 class="logo small">Projectos onde podes ajudar</h1></div>
+<p>Nove projectos de astronomia onde uma pessoa leiga faz trabalho a sério — não é «participar» entre aspas: há planetas descobertos por voluntários e nomes de voluntários em artigos científicos. Cada cartão diz o que fazes na prática, quanto tempo demora e porque importa. Estado verificado a <b>24 de Dezembro de 2026</b>; onde um projecto está parado ou ainda não abriu, diz-se isso mesmo.</p>
+
+<section class="noticias"><h2>Últimas notícias — 24 de Dezembro de 2026</h2>
+<ul>
+<li><b>Roman:</b> lançado a 30 de Agosto, primeiras imagens a 7 de Dezembro, ciência plena até 1 de Janeiro de 2027. O Planet Hunters Roman foi seleccionado pela NASA e está a abrir.</li>
+<li><b>Esferas de Dyson:</b> o Webb explicou duas das sete candidatas do Project Hephaistos como galáxias de fundo. Nenhuma confirmada.</li>
+<li><b>KELT-15 b resolvido:</b> outros observadores do hemisfério sul dão +0,15 ± 0,67 minutos contra a efeméride recente. O relógio do planeta estava certo; dois pontos de 2020 é que estavam maus.</li>
+<li><b>NASA Exoplanet Archive:</b> o ticket EASD-3462, sobre efemérides compostas erradas em 22 de 46 planetas, continua sem resposta humana há 13 dias.</li>
+<li><b>HAT-P-32 b:</b> a curva submetida pelo Dário (código DCQA) ainda não aparece na página do alvo no Exoplanet Watch. Não se resubmete; espera-se o processamento.</li>
+</ul></section>
+
+<div class="quiz" id="quiz"><h2>Qual é o teu projecto?</h2><div id="qbox"></div></div>
+
+<h2>Os projectos</h2>
+<div class="filtros" id="filtros">
+<button data-f="todos" class="on">Todos</button><button data-f="sem-telescopio">Sem telescópio</button><button data-f="com-telescopio">Com telescópio</button><button data-f="browser">Só browser</button><button data-f="ia">Com IA / dados públicos</button>
+</div>
+<div id="lista"><article class="proj" data-tags="sem-telescopio browser" id="exoplanet-watch">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="70" cy="55" r="26" fill="#f5a623"/><circle cx="70" cy="55" r="9" fill="#101a33"/><polyline points="20,115 110,115 130,128 190,128 210,115 300,115" fill="none" stroke="#ffd166" stroke-width="3"/><text x="215" y="45" fill="#dbe7ff" font-size="13">a estrela escurece</text><text x="215" y="63" fill="#dbe7ff" font-size="13">1–2% por umas horas</text></svg></div>
+<div class="pbody"><span class="estado">Aberto</span><h3>Exoplanet Watch (NASA)</h3>
+<p><b>O que fazes:</b> Pedes um conjunto de imagens de um trânsito já fotografado por um telescópio robótico, medes a curva de luz com o programa gratuito EXOTIC e submetes o tempo do meio do trânsito.</p><p><b>Porque importa:</b> Tempos frescos evitam que o Webb e o Hubble gastem horas caras a apontar para um trânsito que já passou. Cada conjunto dura 2 dias: pedir antes devolve o mesmo.</p>
+<p class="tempo">Tempo: 1–3 horas por conjunto</p>
+<details><summary>Mais detalhe</summary><p>Exemplo real daqui: o Dário tem o código de observador DCQA. Submeteu a curva do HAT-P-32 b a 5 de Dezembro de 2026 (profundidade 2,00 ± 0,26%). E descartou vários conjuntos por critério escrito antes de ver resultados — ruído maior que o sinal não se submete.</p></details>
+<a class="btn" href="https://science.nasa.gov/citizen-science/exoplanet-watch/how-to-contribute/data-checkout">Pedir um conjunto de dados →</a></div></article><article class="proj" data-tags="sem-telescopio browser" id="planet-hunters-tess">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="70" cy="55" r="26" fill="#f5a623"/><circle cx="70" cy="55" r="9" fill="#101a33"/><polyline points="20,115 110,115 130,128 190,128 210,115 300,115" fill="none" stroke="#ffd166" stroke-width="3"/><text x="215" y="45" fill="#dbe7ff" font-size="13">a estrela escurece</text><text x="215" y="63" fill="#dbe7ff" font-size="13">1–2% por umas horas</text></svg></div>
+<div class="pbody"><span class="estado">Aberto</span><h3>Planet Hunters TESS</h3>
+<p><b>O que fazes:</b> Olhas para gráficos de brilho de estrelas do satélite TESS e marcas as descidas que podem ser um planeta a passar à frente.</p><p><b>Porque importa:</b> O olho humano apanha trânsitos longos e estranhos que os algoritmos perdem. Voluntários já entraram como co-autores em artigos e descobriram planetas confirmados, como o TOI 813 b.</p>
+<p class="tempo">Tempo: 10 min de tutorial, depois ao teu ritmo</p>
+<details><summary>Mais detalhe</summary><p>Não precisas de saber astronomia: o tutorial ensina a ler a curva. Cada curva é vista por várias pessoas, por isso um erro teu não estraga nada.</p></details>
+<a class="btn" href="https://www.zooniverse.org/projects/nora-dot-eisner/planet-hunters-tess">Começar a classificar →</a></div></article><article class="proj" data-tags="sem-telescopio browser" id="planet-hunters-roman">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="285" cy="45" r="14" fill="#fff3c4"/><circle cx="160" cy="70" r="10" fill="#f5a623"/><circle cx="178" cy="82" r="4" fill="#7dd3fc"/><path d="M285 45 Q210 20 160 62 M285 45 Q215 105 165 78" stroke="#ffd166" fill="none" stroke-width="2"/><polyline points="20,125 110,125 150,88 175,80 205,95 300,125" fill="none" stroke="#7dd3fc" stroke-width="3"/><text x="20" y="30" fill="#dbe7ff" font-size="13">a gravidade amplia a luz</text></svg></div>
+<div class="pbody"><span class="estado">A abrir</span><h3>Planet Hunters Roman</h3>
+<p><b>O que fazes:</b> Quando abrir: procurar planetas nos dados do telescópio Roman pelo método da microlente — uma estrela em frente amplia a luz de outra atrás, e um planeta dela deixa um solavanco curto nessa amplificação.</p><p><b>Porque importa:</b> A microlente encontra planetas frios e longe da estrela, até planetas sem estrela. É o território que o trânsito não alcança. Projecto seleccionado pela NASA em 2026, liderado por Bernard Gaudi.</p>
+<p class="tempo">Tempo: Por anunciar</p>
+<details><summary>Mais detalhe</summary><p>O Roman foi lançado a 30 de Agosto de 2026, mostrou as primeiras imagens a 7 de Dezembro e entra em ciência plena até 1 de Janeiro de 2027. Este cartão passa a «Aberto» quando houver dados para voluntários.</p></details>
+<a class="btn" href="https://science.nasa.gov/get-involved/citizen-science/nasa-selects-19-new-citizen-science-proposals-in-2026">Ver o anúncio da NASA →</a></div></article><article class="proj" data-tags="sem-telescopio browser" id="rubin">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="20" cy="30" r="2" fill="#dbe7ff"/><circle cx="57" cy="83" r="2" fill="#dbe7ff"/><circle cx="94" cy="56" r="2" fill="#dbe7ff"/><circle cx="131" cy="109" r="2" fill="#dbe7ff"/><circle cx="168" cy="82" r="2" fill="#dbe7ff"/><circle cx="205" cy="55" r="2" fill="#dbe7ff"/><circle cx="242" cy="108" r="2" fill="#dbe7ff"/><circle cx="279" cy="81" r="2" fill="#dbe7ff"/><circle cx="215" cy="70" r="16" fill="none" stroke="#ff6b6b" stroke-width="3"/><circle cx="215" cy="70" r="4" fill="#ff6b6b"/><text x="20" y="128" fill="#dbe7ff" font-size="13">antes → depois: o que mudou?</text></svg></div>
+<div class="pbody"><span class="estado">Aberto</span><h3>Rubin Alert Explorers</h3>
+<p><b>O que fazes:</b> Vês imagens de alertas do observatório Rubin — sítios onde o céu mudou — e dizes se é real ou defeito da imagem.</p><p><b>Porque importa:</b> O Rubin vai gerar cerca de 10 milhões de alertas por noite. Separar o real do artefacto ajuda a apanhar fenómenos raros: estrelas a variar antes de explodir como supernovas, por exemplo. Podes ser a primeira pessoa a ver aquele evento.</p>
+<p class="tempo">Tempo: Minutos por alerta</p>
+<details><summary>Mais detalhe</summary><p>O observatório ainda está a aquecer: parte do que vês é de testes de 2024 e de simulações, e o projecto diz isso abertamente.</p></details>
+<a class="btn" href="https://www.zooniverse.org/projects/tobiasg/rubin-alert-explorers">Explorar alertas →</a></div></article><article class="proj" data-tags="sem-telescopio browser" id="galaxy-zoo">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><ellipse cx="160" cy="70" rx="95" ry="34" fill="none" stroke="#c4b5fd" stroke-width="10" opacity=".7"/><ellipse cx="160" cy="70" rx="55" ry="18" fill="none" stroke="#ffd166" stroke-width="7" opacity=".8"/><circle cx="160" cy="70" r="12" fill="#fff3c4"/><text x="95" y="128" fill="#dbe7ff" font-size="13">disco, espiral ou bola?</text></svg></div>
+<div class="pbody"><span class="estado">Aberto</span><h3>Galaxy Zoo: JWST</h3>
+<p><b>O que fazes:</b> Classificas a forma de galáxias fotografadas pelo telescópio Webb: disco, espiral, bola, fusão.</p><p><b>Porque importa:</b> A forma conta a história. Com o Webb vemos galáxias de quando o universo tinha menos de mil milhões de anos; voluntários ajudaram a mostrar que já havia galáxias em disco arrumadas nessa altura, o que os modelos não esperavam tão cedo.</p>
+<p class="tempo">Tempo: Segundos por galáxia</p>
+<details><summary>Mais detalhe</summary><p>A versão actual usa o levantamento COSMOS-Web, centenas de milhares de imagens. É o projecto mais rápido de começar desta página.</p></details>
+<a class="btn" href="https://www.zooniverse.org/projects/zookeeper/galaxy-zoo">Classificar galáxias →</a></div></article><article class="proj" data-tags="sem-telescopio browser" id="backyard-worlds">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="30" cy="100" r="5" fill="#ff9f68" opacity="0.35"/><circle cx="75" cy="87" r="5" fill="#ff9f68" opacity="0.48"/><circle cx="120" cy="74" r="5" fill="#ff9f68" opacity="0.61"/><circle cx="165" cy="61" r="5" fill="#ff9f68" opacity="0.74"/><circle cx="210" cy="48" r="5" fill="#ff9f68" opacity="0.87"/><circle cx="255" cy="35" r="5" fill="#ff9f68" opacity="1.0"/><text x="20" y="30" fill="#dbe7ff" font-size="13">o ponto que se mexe é vizinho</text></svg></div>
+<div class="pbody"><span class="estado">Entre lotes</span><h3>Backyard Worlds: Planet 9</h3>
+<p><b>O que fazes:</b> Comparas imagens infravermelhas do céu de anos diferentes e procuras o ponto que se mexe: uma anã castanha vizinha, ou o hipotético Planeta Nove.</p><p><b>Porque importa:</b> Os voluntários deste projecto encontraram a maior parte das anãs castanhas conhecidas — objectos entre planeta e estrela, aqui ao lado e por catalogar.</p>
+<p class="tempo">Tempo: Minutos por sequência</p>
+<details><summary>Mais detalhe</summary><p>Estado honesto a 24 de Dezembro de 2026: o projecto estava sem dados novos, a preparar o lote seguinte (confirmado em Outubro e Dezembro de 2026). Guarda o link e volta; não contes começar hoje.</p></details>
+<a class="btn" href="https://www.zooniverse.org/projects/marckuchner/backyard-worlds-planet-9">Ver o projecto →</a></div></article><article class="proj" data-tags="com-telescopio" id="exoclock">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="90" cy="70" r="46" fill="none" stroke="#ffd166" stroke-width="5"/><path d="M90 70 L90 38 M90 70 L115 82" stroke="#ffd166" stroke-width="5"/><polyline points="165,110 205,110 218,122 255,122 268,110 305,110" fill="none" stroke="#7dd3fc" stroke-width="3"/><text x="160" y="45" fill="#dbe7ff" font-size="13">chegou a horas?</text></svg></div>
+<div class="pbody"><span class="estado">Aberto — com telescópio</span><h3>ExoClock</h3>
+<p><b>O que fazes:</b> Com telescópio e câmara próprios, fotografas trânsitos de planetas da lista do projecto e medes a que horas aconteceram.</p><p><b>Porque importa:</b> Prepara a missão ARIEL, da ESA: para estudar atmosferas, é preciso saber a hora exacta de cada trânsito anos depois. Efemérides velhas falham por minutos; observadores amadores mantêm-nas frescas.</p>
+<p class="tempo">Tempo: Uma noite por trânsito</p>
+<details><summary>Mais detalhe</summary><p>Este é o único desta página que pede equipamento teu. Sem telescópio, o Exoplanet Watch faz o mesmo tipo de medição com dados de arquivo.</p></details>
+<a class="btn" href="https://www.exoclock.space/project">Ver o ExoClock →</a></div></article><article class="proj" data-tags="ia" id="hephaistos">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><circle cx="110" cy="65" r="24" fill="#f5a623"/><path d="M55 35 A62 62 0 0 1 165 35 M55 95 A62 62 0 0 0 165 95" stroke="#ff6b6b" stroke-width="6" fill="none"/><path d="M190 110 Q235 60 300 95" stroke="#ff9f68" stroke-width="4" fill="none"/><text x="185" y="45" fill="#dbe7ff" font-size="13">calor a mais no</text><text x="185" y="63" fill="#dbe7ff" font-size="13">infravermelho?</text></svg></div>
+<div class="pbody"><span class="estado">Investigação em curso</span><h3>Esferas de Dyson — Project Hephaistos</h3>
+<p><b>O que fazes:</b> Não podes inscrever-te: é investigação de uma equipa profissional. Fica aqui porque a pergunta é boa e o método se pode reproduzir em pequeno com dados públicos (Gaia + WISE) e ajuda de IA.</p><p><b>Porque importa:</b> Uma civilização que rodeie a estrela com colectores de energia não esconde o calor: a estrutura aquece e brilha no infravermelho. Em 2024, de cerca de 5 milhões de estrelas, sobraram 7 candidatas.</p>
+<p class="tempo">Tempo: Não é aberto a voluntários</p>
+<details><summary>Mais detalhe</summary><p>Estado em Dezembro de 2026: nenhuma confirmada, e a lista encolhe. O Webb mostrou que duas (D e E) são galáxias de fundo alinhadas por acaso; outra (G) é uma galáxia activa; B e C têm contaminação de fundo forte. Candidata não é descoberta.</p></details>
+<a class="btn" href="https://orbitcodex.com/knowledge-base/dyson-sphere-detectability">Ler o estado da procura →</a></div></article><article class="proj" data-tags="sem-telescopio ia" id="varrimento">
+<div class="pimg"><svg viewBox="0 0 320 140" role="img"><rect width="320" height="140" fill="#0b1226"/><polyline points="15,70 60,70 75,95 95,45 115,70 170,70 185,100 205,70 305,70" fill="none" stroke="#7dd3fc" stroke-width="3"/><text x="20" y="30" fill="#dbe7ff" font-size="13">o algoritmo varre, tu decides</text></svg></div>
+<div class="pbody"><span class="estado">Projecto do Multiverso</span><h3>Varrimento próprio do TESS, com IA</h3>
+<p><b>O que fazes:</b> Um algoritmo (BLS) varre curvas de luz públicas do TESS à procura de descidas repetidas; uma pessoa valida cada candidato com critério escrito antes de ver resultados.</p><p><b>Porque importa:</b> É assim que se encontram planetas novos em dados de arquivo: máquina a varrer, humano a decidir, descarte com prova quando o sinal não repete.</p>
+<p class="tempo">Tempo: Sessões de cerca de 1 hora</p>
+<details><summary>Mais detalhe</summary><p>Validado a 24 de Dezembro de 2026: recuperou o WASP-76 b (período certo a 1 minuto) e, às cegas, o HD 219134 b, um sinal 50 vezes mais pequeno. Um sinal no HD 40307 foi descartado porque não repetiu nas curvas seguintes. Deitar fora também é medir.</p></details>
+<a class="btn" href="../../artigo/os-relogios-dos-planetas-parte-3-deitar-fora-tambem-e-medir/">Ler como trabalhamos →</a></div></article></div>
+<p>Regra desta casa, válida para todos: critério escrito antes de ver resultados, sinal que não repete não avança, e candidata não é descoberta. <a href="../">Voltar a Ciência cidadã</a> · <a href="../../exoplanetas/">Zona de Exoplanetas</a></p>
+</main>
+<footer class="wrap">Multiverso · divulgação científica por Dário Cardina<span class="vc" id="vc-total" hidden> · <b></b> visitas ao blog</span></footer>
+<script>
+document.getElementById('filtros').addEventListener('click',function(e){
+ if(e.target.tagName!=='BUTTON')return;
+ document.querySelectorAll('#filtros button').forEach(function(b){b.classList.remove('on')});
+ e.target.classList.add('on'); var f=e.target.dataset.f;
+ document.querySelectorAll('.proj').forEach(function(c){
+  c.style.display=(f==='todos'||c.dataset.tags.split(' ').indexOf(f)>=0)?'':'none';});
+});
+var perguntas=[
+ {q:'Tens telescópio com câmara?',ops:[['Sim',{exoclock:3}],['Não',{}]]},
+ {q:'Quanto tempo tens de cada vez?',ops:[['Minutos',{'galaxy-zoo':2,rubin:2,'planet-hunters-tess':1}],['Uma hora ou mais',{'exoplanet-watch':2,varrimento:2}]]},
+ {q:'O que te puxa mais?',ops:[['Descobrir planetas',{'planet-hunters-tess':2,'planet-hunters-roman':2,varrimento:1}],['Medir com precisão',{'exoplanet-watch':2,exoclock:1}],['Ver coisas novas no céu',{rubin:2,'galaxy-zoo':1,'backyard-worlds':1}]]}
+];
+var qi=0,pontos={},qbox=document.getElementById('qbox');
+function mostra(){
+ if(qi>=perguntas.length){
+  var best=Object.keys(pontos).sort(function(a,b){return pontos[b]-pontos[a]})[0]||'planet-hunters-tess';
+  var nome=document.querySelector('#'+best+' h3').textContent;
+  qbox.innerHTML='<p>Começa por: <b>'+nome+'</b></p><p><a href="#'+best+'">Ver o cartão ↓</a></p>';
+  return;}
+ var p=perguntas[qi];
+ qbox.innerHTML='<p><b>'+(qi+1)+'.</b> '+p.q+'</p>'+p.ops.map(function(o,i){return '<button data-i="'+i+'">'+o[0]+'</button>'}).join('');
+ qbox.querySelectorAll('button').forEach(function(b){b.onclick=function(){
+  var pts=p.ops[+b.dataset.i][1];
+  Object.keys(pts).forEach(function(k){pontos[k]=(pontos[k]||0)+pts[k]});
+  qi++; mostra();}});
+}
+mostra();
+</script>
+<script data-goatcounter="https://multiverso.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>
+(function(){function show(el,path){fetch("https://multiverso.goatcounter.com/counter/"+path+".json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||j.count===undefined)return;el.querySelector("b").textContent=j.count;el.hidden=false;}).catch(function(){});}
+var t=document.getElementById("vc-total");if(t)show(t,"TOTAL");})();
+</script>
+</body></html>
