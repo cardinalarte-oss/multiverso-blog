@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Einstein@Home — Ciência cidadã — Multiverso</title>
+<meta name="description" content="Computadores de voluntários procuram ondas gravitacionais contínuas e pulsares novos. Explicado para leigos, com interactivo.">
+<link rel="canonical" href="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/einstein-at-home/">
+<meta property="og:title" content="Einstein@Home"><meta property="og:description" content="Computadores de voluntários procuram ondas gravitacionais contínuas e pulsares novos. Explicado para leigos, com interactivo."><meta property="og:type" content="website"><meta property="og:site_name" content="Multiverso"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/einstein-at-home/">
+<meta name="theme-color" content="#080c16"><link rel="icon" type="image/svg+xml" href="../../../assets/logo-simbolo.svg">
+<link rel="alternate" type="application/rss+xml" title="Multiverso" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../../style.css"><style>
+.estado{display:inline-block;background:#ffd166;color:#101a33;font:600 .78rem Inter,sans-serif;padding:.15rem .6rem;border-radius:99px}
+.caixa{border:1px solid #22304f;border-radius:14px;padding:1rem 1.2rem;margin:1.2rem 0;background:#0b1226}
+.noticias{border-left:4px solid #ffd166;padding:.4rem 1rem;margin:1.4rem 0}
+figure{margin:1.2rem 0}figure svg{width:100%;height:auto;border-radius:10px}
+figcaption{opacity:.85;font-size:.92rem;margin-top:.4rem}
+.inter button{margin:.25rem;padding:.5rem 1rem;border-radius:10px;border:1px solid #3a4d78;background:transparent;color:inherit;cursor:pointer;font:600 .92rem Inter,sans-serif}
+.inter button.on{background:#ffd166;color:#101a33}
+.inter input[type=range]{width:100%}
+.res{font-weight:600;margin-top:.6rem}
+ol.passos li{margin:.35rem 0}
+</style></head><body>
+<header class="bar wrap"><a class="brand" href="../../../"><img class="logo" src="../../../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../../../exoplanetas/">Exoplanetas</a><a href="../../">Ciência cidadã</a><a href="../../../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../../../singularidade-ia/">Singularidade da IA</a><a href="../../../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
+<main class="wrap">
+<div class="masthead"><div class="kicker">Ciência cidadã · <a href="../">todos os projectos</a></div><h1 class="logo small">Einstein@Home</h1></div>
+<p><span class="estado">Aberto · computação distribuída</span> Estado verificado a <b>25 de Dezembro de 2026</b>.</p>
+<p>Uma <b>estrela de neutrões</b> é o núcleo esmagado de uma estrela morta: uma bola do tamanho de uma cidade com mais massa do que o Sol, a rodar por vezes centenas de vezes por segundo. Se tiver uma pequena deformação, ao rodar abana o próprio espaço-tempo e emite <b>ondas gravitacionais</b> contínuas — um sussurro permanente, muito mais fraco do que o estrondo das fusões de buracos negros que o LIGO já ouve. Encontrá-lo exige somar meses de dados e testar uma montanha de frequências possíveis. O <b>Einstein@Home</b> reparte essa procura, e também a procura de <b>pulsares</b> novos, pelos computadores de voluntários através do BOINC.</p>
+<figure><svg viewBox="0 0 640 220" role="img"><rect width="640" height="220" fill="#0b1226"/><circle cx="170" cy="110" r="30" fill="#ffd166"/><ellipse cx="170" cy="110" rx="95" ry="34" fill="none" stroke="#7dd3fc" stroke-width="2"/><ellipse cx="170" cy="110" rx="140" ry="50" fill="none" stroke="#3a4d78" stroke-width="2"/><line x1="170" y1="110" x2="300" y2="35" stroke="#ff8fa3" stroke-width="4"/><text x="330" y="70" fill="#dbe7ff" font-size="15">a estrela roda e emite</text><text x="330" y="94" fill="#dbe7ff" font-size="15">ondas gravitacionais contínuas</text><text x="330" y="130" fill="#dbe7ff" font-size="15">o feixe de radiação varre o céu:</text><text x="330" y="152" fill="#dbe7ff" font-size="15">quando passa por nós, é um pulsar</text></svg><figcaption>Esquema: a estrela de neutrões a rodar emite ondas gravitacionais em todas as direcções e um feixe de radiação que, ao varrer a Terra, faz dela um pulsar.</figcaption></figure>
+<h2>O que a ciência faz aqui</h2><p>A ciência aqui é <b>ouvir um sussurro contínuo</b>: uma estrela de neutrões a rodar com uma pequena deformação emite ondas gravitacionais sem parar, mas tão fracas que só aparecem somando meses de dados dos detectores LIGO e Virgo — e testando um número enorme de frequências e posições no céu. O mesmo músculo de computação procura <b>pulsares</b> novos, estrelas de neutrões que varrem o céu com um feixe de radiação, em dados de radiotelescópios e do telescópio Fermi. Nenhum computador sozinho chega; dezenas de milhares juntos chegam.</p><p>Como voluntário: instalas o BOINC uma vez, ligas o projecto, e o teu computador procura sinais quando está livre. Não classificas nada à mão.</p><h2>Como se faz, passo a passo</h2><ol class="passos"><li>Instalas o programa gratuito BOINC no teu computador (Windows, Mac ou Linux).</li><li>Adicionas o projecto Einstein@Home e crias a conta quando ele pedir.</li><li>O BOINC descarrega pacotes de dados — do LIGO, de radiotelescópios ou do telescópio Fermi — e procura sinais neles quando o computador está livre.</li><li>Se um pacote tiver um sinal candidato, a equipa verifica; descobertas de pulsares por voluntários já entraram em artigos.</li></ol>
+<p><b>Tempo:</b> instalação de minutos; depois corre sozinho, nos tempos mortos do computador<br><b>Equipamento:</b> computador ligado à internet; placa gráfica ajuda mas não é obrigatória</p>
+<h2>Porque importa</h2><p>Uma onda gravitacional contínua detectada diria como é a matéria dentro de uma estrela de neutrões, algo que nenhum laboratório reproduz. E cada pulsar novo é um relógio cósmico que serve para testar a relatividade e, em conjunto, para ouvir ondas gravitacionais ainda mais lentas.</p>
+<p><a href="https://einsteinathome.org/"><b>Site oficial do Einstein@Home →</b></a></p>
+<section class="noticias"><h2>Descobertas e novidades recentes</h2><ul><li><b>Dezembro de 2026:</b> um método novo, emprestado da criptografia, encontrou nos dados do telescópio Fermi o pulsar PSR J1622−7204, a rodar 261 vezes por segundo, com cerca de 10 horas de computação — onde a procura clássica, incluindo tempo de Einstein@Home, tinha falhado mesmo com o equivalente a séculos de processador. (<a href="https://atomspark.dev/2026/12/05/a-geometry-based-search-finds-a-pulsar-spinning-261-times-a-second/">fonte</a>)</li><li><b>Próximo passo anunciado:</b> juntar esse método à computação dos voluntários do Einstein@Home para varrer o catálogo do Fermi e procurar pulsares em sistemas binários, que podem ser dezenas ou centenas escondidos. (<a href="https://orbitlight.space/en/news/nasa-data-yields-new-method-for-hunting-hard-to-find-pulsars">fonte</a>)</li><li><b>Marco do projecto:</b> desde 2005, voluntários do Einstein@Home descobriram dezenas de pulsares novos e o projecto é dos mais produtivos da computação distribuída em artigos publicados.</li></ul></section>
+<div class="caixa inter"><h2>Ouve o sussurro: somar tempo faz o sinal aparecer</h2><p>Um sinal contínuo fraco escondido em ruído. Arrasta o tempo de observação somado e vê o pico emergir — é por isto que a procura precisa de tantos computadores.</p>
+<label>Tempo de dados somado: <b id="eh-v">1 dia</b></label><input type="range" id="eh" min="0" max="100" step="1" value="0">
+<svg viewBox="0 0 640 190" style="width:100%"><rect width="640" height="190" fill="#0b1226"/><polyline id="eh-line" fill="none" stroke="#7dd3fc" stroke-width="2"/></svg>
+<p class="res" id="eh-res"></p></div>
+
+<div class="caixa"><h2>Registo cá de casa</h2><p>Ainda sem conta nem tarefas registadas cá de casa. Decisão de 25 de Dezembro de 2026: acrescentar o projecto às páginas e começar a fazer algo nele — o registo começa quando houver tarefas reais para contar.</p></div>
+<p><a href="../">← Voltar aos projectos</a> · <a href="../../">Ciência cidadã</a> · <a href="../../../exoplanetas/">Zona de Exoplanetas</a></p>
+</main>
+<footer class="wrap">Multiverso · divulgação científica por Dário Cardina<span class="vc" id="vc-total" hidden> · <b></b> visitas ao blog</span></footer>
+<script>function eh(){var t=+document.getElementById('eh').value;
+var dias=Math.round(Math.pow(1.055,t));
+document.getElementById('eh-v').textContent=dias<60?dias+' dias':(dias/30).toFixed(0)+' meses';
+var amp=t*t*0.011;var pts=[];
+for(var x=20;x<=620;x+=6){var ruido=(Math.sin(x*12.9898)*43758.5453)%1;ruido=Math.abs(ruido)*22-11;
+var pico=amp*Math.exp(-Math.pow(x-380,2)/180);
+pts.push(x+','+(150+ruido-pico));}
+document.getElementById('eh-line').setAttribute('points',pts.join(' '));
+document.getElementById('eh-res').textContent=t<35?'Só ruído: o sinal está lá, mas enterrado.':
+t<70?'Começa a desenhar-se um pico na frequência certa. Ainda não chega para afirmar nada.':
+'O pico destaca-se do ruído. Somar tempo é a única maneira — e testar todas as frequências é o que consome os computadores dos voluntários.';}
+document.getElementById('eh').oninput=eh;eh();</script>
+<script data-goatcounter="https://multiverso.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){function show(el,path){fetch("https://multiverso.goatcounter.com/counter/"+path+".json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||j.count===undefined)return;el.querySelector("b").textContent=j.count;el.hidden=false;}).catch(function(){});}var t=document.getElementById("vc-total");if(t)show(t,"TOTAL");})();</script>
+</body></html>
