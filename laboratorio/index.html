@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Laboratório Multiverso — mexe na ciência — Multiverso</title>
+<meta name="description" content="Três ferramentas para mexer: temperatura de equilíbrio de um planeta, pesar uma estrela pela órbita e treino de caçador de trânsitos. A ciência dos artigos, nas tuas mãos.">
+<link rel="canonical" href="https://cardinalarte-oss.github.io/multiverso-blog/laboratorio/">
+<meta property="og:title" content="Laboratório Multiverso — mexe na ciência"><meta property="og:description" content="Calculadora de temperatura planetária, balança de Kepler e treino de trânsitos."><meta property="og:type" content="website"><meta property="og:site_name" content="Multiverso"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="https://cardinalarte-oss.github.io/multiverso-blog/laboratorio/">
+<meta name="theme-color" content="#080c16"><link rel="icon" type="image/svg+xml" href="../assets/logo-simbolo.svg">
+<link rel="alternate" type="application/rss+xml" title="Multiverso" href="../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap">
+<link rel="stylesheet" href="../style.css">
+<style>
+.ferr{border:1px solid #22304f;border-radius:14px;padding:1.2rem;margin:1.4rem 0;background:#0b1226}
+.ferr h2{margin-top:0}.grande{font:800 3rem Fraunces,serif;color:#ffd166}
+label{display:block;font:600 .95rem Inter,sans-serif;margin:.9rem 0 .3rem}
+input[type=range]{width:100%}
+.presets button,.decide button{margin:.2rem;padding:.5rem 1rem;border-radius:99px;border:1px solid #3a4d78;background:transparent;color:inherit;cursor:pointer;font:600 .92rem Inter,sans-serif}
+.presets button:hover,.decide button:hover{border-color:#ffd166}
+canvas{width:100%;height:auto;background:#080c16;border:1px solid #22304f;border-radius:10px}
+.veredito{border-left:4px solid #ffd166;padding:.4rem 1rem;margin:1rem 0;min-height:1.5em}
+.planeta{font-size:4rem;line-height:1;text-align:center;transition:filter .3s}
+</style></head>
+<body>
+<header class="bar wrap"><a class="brand" href="../"><img class="logo" src="../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../comeca-aqui/">Começa Aqui</a><a href="../laboratorio/">Laboratório</a><a href="../exoplanetas/">Exoplanetas</a><a href="../ciencia-cidada/">Ciência cidadã</a><a href="../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../singularidade-ia/">Singularidade da IA</a></nav></header>
+<main class="wrap">
+<div class="masthead"><div class="kicker">Mexe na ciência</div><h1 class="logo small">Laboratório Multiverso</h1></div>
+<p>Os artigos explicam. Aqui fazes tu as contas — as mesmas contas, com os mesmos números. Três ferramentas, nenhuma precisa de registo nem de matemática prévia.</p>
+
+<section class="ferr">
+<h2>1. Quanto aquece um planeta?</h2>
+<p>A temperatura de equilíbrio: entra energia da estrela, sai luz infravermelha. Quando iguala, estabiliza. O tamanho do planeta nem entra na conta — só a distância e o albedo, a «brancura» que decide quanto calor fica. É a conta do artigo <a href="../artigo/saturno-flutuava-a-terra-devia-estar-a-seis-graus/">«Saturno Flutuava»</a>.</p>
+<div class="planeta" id="planeta">🌍</div>
+<div style="text-align:center"><span class="grande" id="temp">6 °C</span><div id="tempnota">Terra, albedo zero: o modelo simples</div></div>
+<label>Distância à estrela: <span id="distv">1,00</span> UA (1 UA = distância Terra–Sol)</label>
+<input type="range" id="dist" min="0.2" max="30" step="0.01" value="1">
+<label>Albedo: <span id="albv">0,00</span> (0 = preto perfeito, 1 = branco perfeito)</label>
+<input type="range" id="alb" min="0" max="0.9" step="0.01" value="0">
+<div class="presets">
+<button data-d="0.39" data-a="0.09" data-n="Mercúrio">Mercúrio</button>
+<button data-d="0.72" data-a="0.75" data-n="Vénus">Vénus</button>
+<button data-d="1" data-a="0" data-n="Terra (modelo)">Terra, modelo</button>
+<button data-d="1" data-a="0.30" data-n="Terra (albedo real)">Terra, albedo real</button>
+<button data-d="1.52" data-a="0.25" data-n="Marte">Marte</button>
+<button data-d="5.2" data-a="0.50" data-n="Júpiter">Júpiter</button>
+<button data-d="9.5" data-a="0.34" data-n="Saturno">Saturno</button>
+<button data-d="30" data-a="0.29" data-n="Neptuno">Neptuno</button>
+</div>
+<p id="tempexp"></p>
+</section>
+
+<section class="ferr">
+<h2>2. Pesa uma estrela pela órbita</h2>
+<p>Ninguém pôs o Sol numa balança. Mas um planeta em órbita entrega a massa de quem o puxa: é a terceira lei de Kepler. Dá-me a distância e o tempo de uma volta, e eu digo-te a massa da estrela. É a conta do artigo <a href="../artigo/como-se-pesa-um-planeta/">«Como Se Pesa um Planeta?»</a> — ao contrário.</p>
+<div style="text-align:center"><span class="grande" id="massa">1,00</span><div>massas do Sol</div></div>
+<label>Distância do planeta à estrela: <span id="av">1,00</span> UA</label>
+<input type="range" id="a" min="0.05" max="30" step="0.01" value="1">
+<label>Tempo de uma volta completa: <span id="pv">1,00</span> anos</label>
+<input type="range" id="p" min="0.01" max="165" step="0.01" value="1">
+<div class="presets">
+<button data-a="1" data-p="1">Terra à volta do Sol</button>
+<button data-a="5.2" data-p="11.86">Júpiter à volta do Sol</button>
+<button data-a="30" data-p="165">Neptuno à volta do Sol</button>
+<button data-a="0.05" data-p="0.011">Um «Júpiter quente»</button>
+</div>
+<p id="massaexp"></p>
+</section>
+
+<section class="ferr">
+<h2>3. Caçador de trânsitos: planeta ou ruído?</h2>
+<p>Quando um planeta passa à frente da estrela, a luz desce um bocadinho, sempre igual, sempre a tempo. O ruído também desce — mas não repete. Vê cada curva dobrada no período e decide. É o trabalho real dos <a href="../ciencia-cidada/projectos/">projectos de ciência cidadã</a>, e os descartes são inspirados em casos verdadeiros deste blog.</p>
+<canvas id="curva" width="900" height="340"></canvas>
+<p><strong id="caso">Caso 1 de 6</strong> · Pontos: <span id="pontos">0</span></p>
+<div class="decide">
+<button id="btn-planeta">É um planeta</button>
+<button id="btn-ruido">É ruído, descarta</button>
+</div>
+<div class="veredito" id="veredito">Olha para a descida: é limpa, tem fundo chato e lados direitos? Ou é um borrão?</div>
+</section>
+</main>
+<footer class="wrap">Multiverso · divulgação científica por Dário Cardina</footer>
+<script>
+// 1 temperatura
+var dist=document.getElementById("dist"),alb=document.getElementById("alb");
+function temp(nome){
+ var d=+dist.value,A=+alb.value,T=279*Math.pow(1-A,0.25)/Math.sqrt(d),C=T-273.15;
+ document.getElementById("distv").textContent=d.toFixed(2).replace(".",",");
+ document.getElementById("albv").textContent=A.toFixed(2).replace(".",",");
+ document.getElementById("temp").textContent=Math.round(C)+" °C";
+ if(nome)document.getElementById("tempnota").textContent=nome+" — modelo simples, sem atmosfera";
+ var e=document.getElementById("tempexp"),pl=document.getElementById("planeta");
+ if(C>100){e.textContent="Acima dos 100 °C: água líquida à superfície, nem pensar. É o regime de Mercúrio e dos «Júpiteres quentes».";pl.textContent="🔥";}
+ else if(C>0&&C<40){e.textContent="Na zona onde a água pode ser líquida. Atenção: a Terra real está a cerca de 20 °C, não a 6 — a diferença é o efeito de estufa, que este modelo não tem.";pl.textContent="🌍";}
+ else if(C<=0&&C>-60){e.textContent="Abaixo de zero: sem atmosfera a guardar calor, a superfície congela. Marte vive aqui.";pl.textContent="🧊";}
+ else{e.textContent="Frio de rachar: é o reino dos gigantes de gás e gelo, onde «superfície» nem existe.";pl.textContent="🪐";}
+}
+dist.oninput=function(){temp()};alb.oninput=function(){temp()};
+document.querySelectorAll(".presets button[data-d]").forEach(function(b){b.onclick=function(){dist.value=b.dataset.d;alb.value=b.dataset.a;temp(b.dataset.n);};});
+temp("Terra, albedo zero: o modelo simples");
+// 2 massa
+var a=document.getElementById("a"),p=document.getElementById("p");
+function massa(){
+ var av=+a.value,pv=+p.value,M=Math.pow(av,3)/Math.pow(pv,2);
+ document.getElementById("av").textContent=av.toFixed(2).replace(".",",");
+ document.getElementById("pv").textContent=pv.toFixed(2).replace(".",",");
+ document.getElementById("massa").textContent=M<0.01?M.toExponential(1).replace(".",","):M.toFixed(2).replace(".",",");
+ var e=document.getElementById("massaexp");
+ if(Math.abs(M-1)<0.15)e.textContent="Uma massa solar: acabaste de pesar o Sol sem sair da cadeira. Todos os planetas do Sistema Solar dão a mesma resposta — é assim que sabemos que a conta está certa.";
+ else if(M>2)e.textContent="Uma estrela bem mais pesada que o Sol. Para o planeta andar tão depressa a essa distância, quem puxa tem de ser forte.";
+ else if(M<0.3)e.textContent="Uma estrela leve, uma anã vermelha talvez. A maioria das estrelas da galáxia é assim — e os planetas delas andam colados.";
+ else e.textContent="Massa = distância ao cubo a dividir pelo período ao quadrado. Kepler, 1619. Ainda funciona.";
+}
+a.oninput=massa;p.oninput=massa;
+document.querySelectorAll(".presets button[data-a]").forEach(function(b){b.onclick=function(){a.value=b.dataset.a;p.value=b.dataset.p;massa();};});
+massa();
+// 3 transitos
+var CASOS=[
+{prof:0.028,ruido:0.0015,planeta:true,txt:"Planeta, e dos fáceis: descida de 2,8%, fundo chato, lados direitos. É o género do TrES-3 — um gigante a tapar a estrela sem vergonha."},
+{prof:0.00023,ruido:0.00012,planeta:false,txt:"Ruído. Descida de 0,023% que nas curvas seguintes caiu para metade — foi o caso real do HD 85512, descartado aqui no blog. Não repete, não avança."},
+{prof:0.008,ruido:0.002,planeta:true,txt:"Planeta: 0,8% de descida, limpa e com forma de caixa. Um Neptuno quente, provavelmente."},
+{prof:0,ruido:0.004,planeta:false,txt:"Ruído puro: não há descida nenhuma, só o telescópio a respirar. A maior parte do trabalho é deitar fora bem."},
+{prof:0.001,ruido:0.00035,planeta:true,txt:"Planeta pequeno: 0,10% — uma Terra grande ou uma super-Terra. É para isto que servem os teus olhos no Planet Hunters."},
+{prof:0.015,ruido:0.012,planeta:false,txt:"Descarta: a descida existe mas está afogada em ruído de 1,2%. Sinal contra ruído mau demais — foi assim que conjuntos reais foram para o lixo na Parte 3 dos Relógios."}
+];
+var ci=0,pontos=0,seed=7;
+function rnd(){seed=(seed*1103515245+12345)%2147483648;return seed/2147483648;}
+function desenha(){
+ var c=CASOS[ci],cv=document.getElementById("curva"),x=cv.getContext("2d");
+ x.clearRect(0,0,900,340);x.strokeStyle="#3a4d78";x.beginPath();x.moveTo(60,40);x.lineTo(60,290);x.lineTo(860,290);x.stroke();
+ x.fillStyle="#9db4dd";x.font="15px Inter";x.fillText("luz da estrela",64,32);x.fillText("tempo (dobrado no período)",640,320);
+ var escala=0.035;
+ for(var i=0;i<420;i++){
+  var t=rnd(),f=1+(rnd()+rnd()+rnd()-1.5)/1.5*c.ruido*1.4;
+  if(t>0.42&&t<0.58)f-=c.prof;
+  var px=60+t*800,py=290-(f-(1-escala))/escala*240;
+  x.fillStyle="#ffd166";x.beginPath();x.arc(px,Math.max(45,Math.min(288,py)),2.2,0,7);x.fill();
+ }
+ document.getElementById("caso").textContent="Caso "+(ci+1)+" de "+CASOS.length;
+ document.getElementById("pontos").textContent=pontos;
+}
+function decide(escolha){
+ var c=CASOS[ci],certo=escolha===c.planeta;
+ if(certo)pontos++;
+ document.getElementById("veredito").innerHTML=(certo?"<strong>Certo.</strong> ":"<strong>Não.</strong> ")+c.txt;
+ ci++;
+ if(ci>=CASOS.length){
+  document.getElementById("caso").textContent="Fim do treino";
+  document.getElementById("pontos").textContent=pontos;
+  document.getElementById("veredito").innerHTML+="<br><strong>"+pontos+" em "+CASOS.length+".</strong> "+(pontos>=5?"Olho de caçador. O Planet Hunters TESS está à tua espera.":pontos>=3?"Bom começo — é exactamente assim que se aprende: caso a caso.":"É assim para toda a gente ao início. A regra de ouro: só avança quem repete.")+' <a href="../ciencia-cidada/projectos/">Ver projectos onde ajudar →</a>';
+  ci=0;pontos=0;seed=7;
+  setTimeout(desenha,400);
+ }else setTimeout(desenha,400);
+}
+document.getElementById("btn-planeta").onclick=function(){decide(true);};
+document.getElementById("btn-ruido").onclick=function(){decide(false);};
+desenha();
+</script>
+</body></html>
