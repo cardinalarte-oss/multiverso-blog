@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Varrimento próprio do TESS, com IA — Ciência cidadã — Multiverso</title>
+<meta name="description" content="O projecto cá de casa: procurar trânsitos em curvas públicas do TESS com critério escrito antes e descartes com prova.">
+<link rel="canonical" href="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/varrimento-tess-ia/">
+<meta property="og:title" content="Varrimento próprio do TESS, com IA"><meta property="og:description" content="O projecto cá de casa: procurar trânsitos em curvas públicas do TESS com critério escrito antes e descartes com prova."><meta property="og:type" content="website"><meta property="og:site_name" content="Multiverso"><meta property="og:locale" content="pt_PT"><meta property="og:url" content="https://cardinalarte-oss.github.io/multiverso-blog/ciencia-cidada/projectos/varrimento-tess-ia/">
+<meta name="theme-color" content="#080c16"><link rel="icon" type="image/svg+xml" href="../../../assets/logo-simbolo.svg">
+<link rel="alternate" type="application/rss+xml" title="Multiverso" href="../../../feed.xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,800&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&family=Inter:wght@500;600&display=swap">
+<link rel="stylesheet" href="../../../style.css"><style>
+.estado{display:inline-block;background:#ffd166;color:#101a33;font:600 .78rem Inter,sans-serif;padding:.15rem .6rem;border-radius:99px}
+.caixa{border:1px solid #22304f;border-radius:14px;padding:1rem 1.2rem;margin:1.2rem 0;background:#0b1226}
+.noticias{border-left:4px solid #ffd166;padding:.4rem 1rem;margin:1.4rem 0}
+figure{margin:1.2rem 0}figure svg{width:100%;height:auto;border-radius:10px}
+figcaption{opacity:.85;font-size:.92rem;margin-top:.4rem}
+.inter button{margin:.25rem;padding:.5rem 1rem;border-radius:10px;border:1px solid #3a4d78;background:transparent;color:inherit;cursor:pointer;font:600 .92rem Inter,sans-serif}
+.inter button.on{background:#ffd166;color:#101a33}
+.inter input[type=range]{width:100%}
+.res{font-weight:600;margin-top:.6rem}
+ol.passos li{margin:.35rem 0}
+</style></head><body>
+<header class="bar wrap"><a class="brand" href="../../../"><img class="logo" src="../../../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../../../exoplanetas/">Exoplanetas</a><a href="../../">Ciência cidadã</a><a href="../../../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../../../singularidade-ia/">Singularidade da IA</a><a href="../../../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
+<main class="wrap">
+<div class="masthead"><div class="kicker">Ciência cidadã · <a href="../">todos os projectos</a></div><h1 class="logo small">Varrimento próprio do TESS, com IA</h1></div>
+<p><span class="estado">Projecto próprio</span> Estado verificado a <b>25 de Dezembro de 2026</b>.</p>
+<p>Este não é um projecto de uma instituição: é o nosso. Com dados públicos do TESS e uma IA a correr as contas, procuramos descidas de luz que repetem — a assinatura de um planeta — em estrelas brilhantes. A regra que manda em tudo: <b>critério escrito antes de ver resultados</b>, ferramenta validada em planetas conhecidos antes de procurar desconhecidos, e sinal que não repete noutras curvas da mesma estrela morre ali.</p>
+<figure><svg viewBox="0 0 640 220" role="img"><rect width="640" height="220" fill="#0b1226"/><polyline points="40,80 150,80 165,115 215,115 230,80 340,80 355,115 405,115 420,80 600,80" fill="none" stroke="#ffd166" stroke-width="3"/><text x="40" y="45" fill="#dbe7ff" font-size="15">curva 1: descida de 0,020%</text><polyline points="40,175 150,175 165,183 215,183 230,175 340,175 355,183 405,183 420,175 600,175" fill="none" stroke="#ff8fa3" stroke-width="3"/><text x="40" y="145" fill="#dbe7ff" font-size="15">curva 2, mesmo período: 0,006% — não repete, descarta</text></svg><figcaption>O teste que decide: o mesmo período noutra curva da mesma estrela. Foi assim que o sinal do HD 40307 morreu.</figcaption></figure>
+<h2>O que fazes, passo a passo</h2><ol class="passos"><li>Escolhe estrelas brilhantes com curvas públicas do TESS (arquivo MAST).</li><li>Corre a procura de descidas repetidas (BLS) com períodos fora da zona dos 13,7 dias da órbita do TESS.</li><li>Qualquer sinal acima do limiar é verificado nas curvas seguintes da mesma estrela.</li><li>Só avança quem repetir com profundidade semelhante — e mesmo assim verifica-se o catálogo antes de falar em candidato.</li></ol>
+<p><b>Tempo:</b> sessões de cerca de 1 hora, à segunda-feira<br><b>Equipamento:</b> computador; dados públicos</p>
+<h2>Porque importa</h2><p>É ciência cidadã com as mãos nos dados brutos: aprende-se onde os algoritmos inventam sinais e o que separa um candidato de ruído dobrado. Se um dia algo sobreviver ao critério, merece ser levado a sério porque o resto não sobreviveu.</p>
+<p><a href="../../../exoplanetas/"><b>Zona de Exoplanetas do Multiverso →</b></a></p>
+<section class="noticias"><h2>Descobertas e novidades recentes</h2><ul><li><b>24 de Dezembro de 2026:</b> ferramenta validada duas vezes — recuperou o WASP-76 b (1,81 dias, 1,03%) e encontrou às cegas o planeta conhecido HD 219134 b (3,09 dias, 0,021%).</li><li><b>24 de Dezembro de 2026:</b> lotes 1 e 2 fechados: 28 estrelas varridas, 0 candidatos, descartes com número a decidir em cada um.</li><li><b>Novembro de 2026, contexto:</b> amadores com IA apresentaram 49 candidatos preliminares em arquivos da NASA, nenhum confirmado — o padrão de cuidado é o mesmo: repetir e verificar antes de anunciar. (<a href="https://ffc8ae31-constellation.micah-shackelford.workers.dev/sites/techrepublic.com/article/news-openai-astra-codex-amateur-astronomers-exoplanets/">fonte</a>)</li></ul></section>
+<div class="caixa inter"><h2>Repete ou morre: os descartes reais</h2><p>Escolhe um caso real de 24 de Dezembro de 2026 e vê o número que decidiu.</p>
+<button data-v="40307">HD 40307</button><button data-v="85512">HD 85512</button><button data-v="125612">HD 125612</button><button data-v="219134">HD 219134</button>
+<p class="res" id="var-res"></p></div>
+<div class="caixa"><h2>O meu registo</h2><p>Iniciado a 24 de Dezembro de 2026. <b>28 estrelas varridas, 0 candidatos.</b> Validações: WASP-76 b e HD 219134 b. Descartados com prova: HD 40307, HD 85512 e os sinais fundos sem segunda curva (HD 108874, HD 125612).</p></div>
+<p><a href="../">← Voltar aos projectos</a> · <a href="../../">Ciência cidadã</a> · <a href="../../../exoplanetas/">Zona de Exoplanetas</a></p>
+</main>
+<footer class="wrap">Multiverso · divulgação científica por Dário Cardina<span class="vc" id="vc-total" hidden> · <b></b> visitas ao blog</span></footer>
+<script>var casos={'40307':'Sinal de 0,020% a 8,61 dias; nas curvas seguintes caiu para 0,006% e 0,008%. Não repete → descarta.',
+'85512':'Descida de 0,023% a 12,54 dias; caiu para 0,012% e 0,010%, e o período está colado aos 13,7 dias da órbita do TESS. → descarta.',
+'125612':'O sinal mais fundo do dia, 0,042% a 6,75 dias — mas só há uma curva. Sem repetição possível → não avança.',
+'219134':'Piloto cego: 3,09 dias, 0,021%. É um planeta conhecido dessa estrela. Não é descoberta; é a prova de que a ferramenta encontra o que existe.'};
+document.querySelectorAll('[data-v]').forEach(function(b){b.onclick=function(){
+document.getElementById('var-res').textContent=casos[b.dataset.v];};});</script>
+<script data-goatcounter="https://multiverso.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script>(function(){function show(el,path){fetch("https://multiverso.goatcounter.com/counter/"+path+".json").then(function(r){return r.ok?r.json():null}).then(function(j){if(!j||j.count===undefined)return;el.querySelector("b").textContent=j.count;el.hidden=false;}).catch(function(){});}var t=document.getElementById("vc-total");if(t)show(t,"TOTAL");})();</script>
+</body></html>
