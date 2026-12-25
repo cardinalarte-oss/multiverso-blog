@@ -25,7 +25,7 @@
 .res h3{margin:.5rem 0 .3rem}.res p{margin:.3rem 0;opacity:.9}
 </style></head>
 <body>
-<header class="bar wrap"><a class="brand" href="../"><img class="logo" src="../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../comeca-aqui/">Começa Aqui</a><a href="../exoplanetas/">Exoplanetas</a><a href="../ciencia-cidada/">Ciência cidadã</a><a href="../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../singularidade-ia/">Singularidade da IA</a><a href="../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
+<header class="bar wrap"><a class="brand" href="../"><img class="logo" src="../assets/logo-dark.svg" alt="Multiverso — Divulgação Científica" width="190" height="52"></a><nav><a href="../comeca-aqui/">Começa Aqui</a><a href="../exoplanetas/">Exoplanetas</a><a href="../ciencia-cidada/">Ciência cidadã</a><a href="../ciencia-cidada/projectos/"><b>Projectos</b></a><a href="../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../singularidade-ia/">Singularidade da IA</a><a href="../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
 <main class="wrap">
 <div class="masthead"><div class="kicker">Porta de entrada</div><h1 class="logo small">Começa Aqui</h1></div>
 <p>Gostas de ciência. Lês, vês vídeos, ficas a olhar para o céu mais tempo do que devias. E depois? A informação está espalhada por cursos, canais, museus e projectos que ninguém juntou. Esta página junta.</p>
@@ -52,7 +52,7 @@
 var RECURSOS=[
 {cat:"curso",nome:"Astrofísica Planetária (UFSC)",desc:"Curso gratuito em português, com certificado, do Prof. Alexandre Zabot. É daqui que vêm os resumos da secção Astrofísica Planetária.",url:"https://astrofisica.ufsc.br/"},
 {cat:"curso",nome:"Academia Ciência Viva",desc:"Formação e actividades da rede Ciência Viva, em Portugal inteiro.",url:"https://www.cienciaviva.pt/"},
-{cat:"ajudar",nome:"Projectos de ciência cidadã",desc:"Nove projectos explicados para leigos: o que fazes, quanto demora, porque importa. Começa por aqui.",url:"../ciencia-cidada/projectos/"},
+{cat:"ajudar",nome:"Projectos de ciência cidadã",desc:"Treze projectos explicados para leigos — astronomia, física, genética e biologia: o que fazes, quanto demora, porque importa. Começa por aqui.",url:"../ciencia-cidada/projectos/"},
 {cat:"ajudar",nome:"Zooniverse",desc:"A maior plataforma de ciência cidadã do mundo: galáxias, planetas, animais, manuscritos. Sem equipamento nenhum.",url:"https://www.zooniverse.org/"},
 {cat:"ajudar",nome:"Exoplanet Watch (NASA)",desc:"Observas trânsitos de exoplanetas e os teus dados entram em artigos. Com telescópio próprio ou da rede.",url:"https://exoplanets.nasa.gov/exoplanet-watch/"},
 {cat:"ir",nome:"Pavilhão do Conhecimento",desc:"O museu de ciência de Lisboa, no Parque das Nações. Exposições para mexer, não só para olhar.",url:"https://www.pavconhecimento.pt/"},
@@ -99,7 +99,7 @@ function pergunta(){
 }
 function resultado(){
  var r=respostas,rec=[];
- if(r[3]==="ajudar"||r[2]==="telescopio")rec.push(["Ajudar já","Os nove projectos de ciência cidadã, explicados para leigos — escolhe pelo tempo que tens.","../ciencia-cidada/projectos/"]);
+ if(r[3]==="ajudar"||r[2]==="telescopio")rec.push(["Ajudar já","Os treze projectos de ciência cidadã, explicados para leigos — escolhe pelo tempo que tens.","../ciencia-cidada/projectos/"]);
  if(r[0]==="ceu")rec.push(["O céu, a fundo","A zona de exoplanetas: quantos são, onde estão e como os encontrámos.","../exoplanetas/"]);
  if(r[0]==="ceu"&&(r[1]==="curso"||r[1]==="hora"))rec.push(["Curso gratuito em português","Astrofísica Planetária da UFSC, com certificado. E os resumos das aulas aqui no site.","https://astrofisica.ufsc.br/"]);
  if(r[0]==="ia")rec.push(["IA sem fumo","As Séries A e B: os teus dados, a IA em guerra, quem responde quando a máquina erra.","../singularidade-ia/"]);
