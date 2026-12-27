@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="sans-serif">
+<rect width="1200" height="760" fill="#10182b"/>
+<text x="60" y="70" font-size="40" font-weight="bold" fill="#ffffff">10 conjecturas testadas</text>
+<text x="60" y="108" font-size="22" fill="#b9c4dd">Nove aguentaram-se. Uma ficou sem sinal nos nossos dados.</text>
+<rect x="60" y="150" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="175" r="11" fill="#2e7d32"/>
+<text x="125" y="183" font-size="22" font-weight="bold" fill="#ffffff">229</text>
+<text x="200" y="183" font-size="22" fill="#e8ecf6">Sapos sem BRCA1</text>
+<text x="1120" y="183" font-size="20" fill="#2e7d32" text-anchor="end">Consistente em 6/8 géneros</text>
+<rect x="60" y="208" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="233" r="11" fill="#e8a33d"/>
+<text x="125" y="241" font-size="22" font-weight="bold" fill="#ffffff">237</text>
+<text x="200" y="241" font-size="22" fill="#e8ecf6">Ritmo de 22 letras</text>
+<text x="1120" y="241" font-size="20" fill="#e8a33d" text-anchor="end">Padrão presente; formal inconclusivo</text>
+<rect x="60" y="266" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="291" r="11" fill="#2e7d32"/>
+<text x="125" y="299" font-size="22" font-weight="bold" fill="#ffffff">264</text>
+<text x="200" y="299" font-size="22" fill="#e8ecf6">Fagos sem sítio GATC</text>
+<text x="1120" y="299" font-size="20" fill="#2e7d32" text-anchor="end">Perda consistente: 32/82</text>
+<rect x="60" y="324" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="349" r="11" fill="#2e7d32"/>
+<text x="125" y="357" font-size="22" font-weight="bold" fill="#ffffff">302</text>
+<text x="200" y="357" font-size="22" fill="#e8ecf6">Quarto sinal de paragem</text>
+<text x="1120" y="357" font-size="20" fill="#2e7d32" text-anchor="end">Consistente</text>
+<rect x="60" y="382" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="407" r="11" fill="#e8a33d"/>
+<text x="125" y="415" font-size="22" font-weight="bold" fill="#ffffff">25</text>
+<text x="200" y="415" font-size="22" fill="#e8ecf6">Péptido escondido</text>
+<text x="1120" y="415" font-size="20" fill="#e8a33d" text-anchor="end">Exacto em 7 espécies; formal inconclusivo</text>
+<rect x="60" y="440" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="465" r="11" fill="#e8a33d"/>
+<text x="125" y="473" font-size="22" font-weight="bold" fill="#ffffff">38</text>
+<text x="200" y="473" font-size="22" fill="#e8ecf6">Colibris sem MHC I</text>
+<text x="1120" y="473" font-size="20" fill="#e8a33d" text-anchor="end">0/6 genes intactos em 4/4; formal inconclusivo</text>
+<rect x="60" y="498" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="523" r="11" fill="#c62828"/>
+<text x="125" y="531" font-size="22" font-weight="bold" fill="#ffffff">266</text>
+<text x="200" y="531" font-size="22" fill="#e8ecf6">Espaçadores por voltas da hélice</text>
+<text x="1120" y="531" font-size="20" fill="#c62828" text-anchor="end">SEM SINAL nos nossos 6 pares</text>
+<rect x="60" y="556" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="581" r="11" fill="#2e7d32"/>
+<text x="125" y="589" font-size="22" font-weight="bold" fill="#ffffff">153</text>
+<text x="200" y="589" font-size="22" fill="#e8ecf6">Cicatriz TA na diatomácea</text>
+<text x="1120" y="589" font-size="20" fill="#2e7d32" text-anchor="end">Consistente: 35,6% do genoma</text>
+<rect x="60" y="614" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="639" r="11" fill="#2e7d32"/>
+<text x="125" y="647" font-size="22" font-weight="bold" fill="#ffffff">235</text>
+<text x="200" y="647" font-size="22" fill="#e8ecf6">Ácaros sem POLE1</text>
+<text x="1120" y="647" font-size="20" fill="#2e7d32" text-anchor="end">Consistente: 0 hits em 6/6</text>
+<rect x="60" y="672" width="1080" height="50" rx="8" fill="#1b2540"/>
+<circle cx="95" cy="697" r="11" fill="#2e7d32"/>
+<text x="125" y="705" font-size="22" font-weight="bold" fill="#ffffff">36</text>
+<text x="200" y="705" font-size="22" fill="#e8ecf6">Via do xiquimato em rotíferos</text>
+<text x="1120" y="705" font-size="20" fill="#2e7d32" text-anchor="end">Consistente: via completa 3/3</text>
+</svg>
