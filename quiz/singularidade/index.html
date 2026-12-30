@@ -1,0 +1,661 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="data:," />
+    <title>A singularidade já chegou a tua casa? — Quiz Multiverso</title>
+    <meta name="description" content="Cinco perguntas sobre IA no dia a dia, matemática e auto-aperfeiçoamento. No fim, a tua pontuação e um texto pronto a colar nos comentários." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@500;600&family=Newsreader:ital,opsz,wght@1,6..72,500;1,6..72,600&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #eef1f6;
+        --surface: #ffffff;
+        --surface-2: #e3e9f2;
+        --ink: #10182b;
+        --ink-2: #46536e;
+        --line: #c9d2e2;
+        --accent: #c8500a;
+        --accent-ink: #ffffff;
+        --accent-soft: #fbe9dc;
+        --good: #177245;
+        --good-soft: #e0f2e7;
+        --bad: #b3261e;
+        --bad-soft: #fbe7e5;
+        --ring: #10182b;
+        --shadow: 0 18px 44px rgba(16, 24, 43, 0.14);
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #0a0f1d;
+          --surface: #121a2e;
+          --surface-2: #1a2440;
+          --ink: #eef2fb;
+          --ink-2: #a7b3cc;
+          --line: #2b3857;
+          --accent: #ff8a3d;
+          --accent-ink: #1c0e02;
+          --accent-soft: #33200f;
+          --good: #4cc38a;
+          --good-soft: #12301f;
+          --bad: #ff8a80;
+          --bad-soft: #381714;
+          --ring: #eef2fb;
+          --shadow: 0 18px 44px rgba(0, 0, 0, 0.45);
+        }
+      }
+      * { box-sizing: border-box; }
+      html { -webkit-text-size-adjust: 100%; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Archivo", system-ui, -apple-system, "Segoe UI", sans-serif;
+        line-height: 1.5;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      button, a.btn { min-height: 44px; font: inherit; }
+      .wrap {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 28px 18px 56px;
+      }
+      /* ---------- cabeçalho ---------- */
+      .kicker {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin: 0 0 14px;
+      }
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr auto;
+        gap: 18px;
+        align-items: center;
+      }
+      h1 {
+        font-size: clamp(2rem, 8.5vw, 3.4rem);
+        line-height: 1.04;
+        letter-spacing: -0.02em;
+        font-weight: 800;
+        margin: 0;
+        text-wrap: balance;
+      }
+      h1 em {
+        font-family: "Newsreader", Georgia, serif;
+        font-style: italic;
+        font-weight: 600;
+        letter-spacing: 0;
+      }
+      .rings { width: clamp(92px, 24vw, 150px); height: auto; flex: none; }
+      .rings circle { fill: none; stroke: var(--ring); }
+      .rings .core { fill: var(--accent); stroke: none; }
+      .lede {
+        font-size: 1.08rem;
+        color: var(--ink-2);
+        max-width: 34em;
+        margin: 18px 0 0;
+      }
+      .lede strong { color: var(--ink); }
+      /* ---------- cartão do quiz ---------- */
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        box-shadow: var(--shadow);
+        padding: clamp(20px, 5vw, 34px);
+        margin-top: 30px;
+      }
+      .meta {
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 12px;
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.82rem;
+        font-weight: 600;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--ink-2);
+      }
+      .meta .score-live { color: var(--accent); white-space: nowrap; }
+      .bar {
+        height: 8px;
+        border-radius: 99px;
+        background: var(--surface-2);
+        margin: 12px 0 26px;
+        overflow: hidden;
+      }
+      .bar > div {
+        height: 100%;
+        width: 0%;
+        border-radius: 99px;
+        background: var(--accent);
+        transition: width 0.45s ease;
+      }
+      .topic {
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.78rem;
+        font-weight: 600;
+        letter-spacing: 0.12em;
+        text-transform: uppercase;
+        color: var(--accent);
+        margin: 0 0 8px;
+      }
+      h2.question {
+        font-size: clamp(1.35rem, 5.4vw, 1.8rem);
+        line-height: 1.22;
+        letter-spacing: -0.01em;
+        margin: 0 0 22px;
+        text-wrap: balance;
+      }
+      .options { display: grid; gap: 10px; }
+      .option {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        width: 100%;
+        text-align: left;
+        padding: 15px 16px;
+        border: 1.5px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface);
+        color: var(--ink);
+        font-size: 1.02rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: border-color 0.15s ease, background 0.15s ease, transform 0.1s ease;
+      }
+      .option .letter {
+        flex: none;
+        width: 32px; height: 32px;
+        display: grid; place-items: center;
+        border-radius: 50%;
+        border: 1.5px solid var(--line);
+        font-family: "IBM Plex Mono", ui-monospace, monospace;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: var(--ink-2);
+      }
+      .option:hover:not(:disabled) { border-color: var(--accent); }
+      .option:active:not(:disabled) { transform: scale(0.99); }
+      .option:focus-visible, .btn:focus-visible, textarea:focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      .option:disabled { cursor: default; opacity: 0.75; }
+      .option.correct {
+        border-color: var(--good);
+        background: var(--good-soft);
+        opacity: 1;
+      }
+      .option.correct .letter { border-color: var(--good); background: var(--good); color: #fff; }
+      .option.wrong {
+        border-color: var(--bad);
+        background: var(--bad-soft);
+        opacity: 1;
+      }
+      .option.wrong .letter { border-color: var(--bad); background: var(--bad); color: #fff; }
+      .feedback {
+        margin-top: 20px;
+        border-radius: 14px;
+        padding: 16px 18px;
+        font-size: 1rem;
+        display: none;
+      }
+      .feedback.show { display: block; }
+      .feedback.good { background: var(--good-soft); }
+      .feedback.bad { background: var(--bad-soft); }
+      .feedback .verdict {
+        font-weight: 800;
+        margin: 0 0 4px;
+      }
+      .feedback.good .verdict { color: var(--good); }
+      .feedback.bad .verdict { color: var(--bad); }
+      .feedback p { margin: 0; }
+      .actions { margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 13px 24px;
+        border-radius: 99px;
+        border: 1.5px solid var(--accent);
+        background: var(--accent);
+        color: var(--accent-ink);
+        font-weight: 700;
+        font-size: 1.02rem;
+        text-decoration: none;
+        cursor: pointer;
+        transition: transform 0.1s ease, opacity 0.15s ease;
+      }
+      .btn:active { transform: scale(0.98); }
+      .btn.ghost {
+        background: transparent;
+        color: var(--ink);
+        border-color: var(--line);
+      }
+      .btn[hidden] { display: none; }
+      /* ---------- resultado ---------- */
+      .result { display: none; }
+      .result.show { display: block; }
+      .big-score {
+        display: flex;
+        align-items: baseline;
+        gap: 6px;
+        margin: 6px 0 2px;
+      }
+      .big-score .num {
+        font-size: clamp(4.2rem, 18vw, 6.5rem);
+        font-weight: 800;
+        letter-spacing: -0.04em;
+        line-height: 1;
+        color: var(--accent);
+      }
+      .big-score .of {
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--ink-2);
+      }
+      .result-title {
+        font-size: clamp(1.5rem, 6vw, 2rem);
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        line-height: 1.15;
+        margin: 10px 0 8px;
+        text-wrap: balance;
+      }
+      .result-text { color: var(--ink-2); font-size: 1.05rem; margin: 0; max-width: 36em; }
+      .dots { display: flex; gap: 8px; margin: 20px 0 4px; }
+      .dots span {
+        width: 14px; height: 14px;
+        border-radius: 50%;
+        border: 2px solid var(--line);
+      }
+      .dots span.hit { background: var(--good); border-color: var(--good); }
+      .dots span.miss { background: var(--bad); border-color: var(--bad); }
+      .share-box { margin-top: 28px; }
+      .share-box label {
+        display: block;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+      .share-box textarea {
+        width: 100%;
+        min-height: 128px;
+        resize: vertical;
+        padding: 14px 16px;
+        border: 1.5px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface-2);
+        color: var(--ink);
+        font: inherit;
+        font-size: 0.98rem;
+        line-height: 1.45;
+      }
+      .copied {
+        font-weight: 700;
+        color: var(--good);
+        align-self: center;
+        display: none;
+      }
+      .copied.show { display: inline; }
+      /* ---------- chamada para o artigo ---------- */
+      .article-cta {
+        margin-top: 26px;
+        border: 1px solid var(--line);
+        border-radius: 20px;
+        padding: clamp(20px, 5vw, 30px);
+        background: var(--surface);
+        display: grid;
+        gap: 6px;
+      }
+      .article-cta .topic { margin: 0; }
+      .article-cta h2 {
+        font-size: clamp(1.4rem, 5.6vw, 1.9rem);
+        margin: 0;
+        letter-spacing: -0.01em;
+        line-height: 1.15;
+      }
+      .article-cta p { color: var(--ink-2); margin: 4px 0 14px; max-width: 36em; }
+      .article-cta .btn { justify-self: start; }
+      footer {
+        margin-top: 34px;
+        color: var(--ink-2);
+        font-size: 0.92rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 18px;
+      }
+      footer a { color: var(--ink); font-weight: 600; padding: 6px 0; }
+      @media (prefers-reduced-motion: reduce) {
+        .bar > div, .option, .btn { transition: none; }
+      }
+      @media (max-width: 480px) {
+        .hero { grid-template-columns: 1fr; }
+        .rings { width: 84px; order: -1; }
+        .actions .btn { flex: 1 1 auto; }
+      }
+    </style>
+  </head>
+  <body><style>.mvbar{max-width:760px;margin:0 auto;padding:18px 18px 0}.mvbar .brand{font-weight:800;color:var(--ink);text-decoration:none;font-size:1.1rem}.mvnav{display:flex;gap:14px;overflow-x:auto;white-space:nowrap;padding:10px 0 4px}.mvnav a,.mvfoot a{color:var(--ink-2);text-decoration:none;font-size:.92rem}.mvnav a:hover,.mvfoot a:hover{color:var(--accent)}.mvcont{max-width:760px;margin:0 auto;padding:0 18px 10px}.mvcont ul{padding-left:18px}.mvcont a{color:var(--accent)}.mvfoot{max-width:760px;margin:0 auto;padding:18px;border-top:1px solid var(--line)}.mvfoot nav{display:flex;gap:14px;flex-wrap:wrap}.mvfoot p{color:var(--ink-2);font-size:.9rem}</style><header class="mvbar"><a class="brand" href="../../">Multiverso — Divulgação Científica</a><nav class="mvnav" aria-label="Secções"><a href="../../comeca-aqui/">Começa Aqui</a><a href="../../laboratorio/">Laboratório</a><a href="../../ceu-esta-noite/">Céu Esta Noite</a><a href="../../exoplanetas/">Exoplanetas</a><a href="../../ciencia-cidada/">Ciência Cidadã</a><a href="../../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../../singularidade-ia/">Singularidade da IA</a><a href="../../porque-sim/">Porque Sim Não É Resposta</a></nav></header>
+    <main class="wrap">
+      <p class="kicker">Multiverso · Singularidade da IA</p>
+      <div class="hero">
+        <h1>A singularidade já chegou <em>a tua casa?</em></h1>
+        <svg class="rings" viewBox="0 0 160 160" aria-hidden="true" focusable="false">
+          <circle cx="80" cy="80" r="76" stroke-width="1.5" stroke-dasharray="3 7" />
+          <circle cx="80" cy="80" r="58" stroke-width="2" />
+          <circle cx="80" cy="80" r="40" stroke-width="1.5" stroke-dasharray="10 6" />
+          <circle cx="80" cy="80" r="23" stroke-width="2.5" />
+          <circle class="core" cx="80" cy="80" r="9" />
+        </svg>
+      </div>
+      <p class="lede">
+        «Chegou» é a palavra a testar. Cinco perguntas sobre IA no dia a dia,
+        matemática e auto-aperfeiçoamento. No fim tens a tua pontuação e um
+        texto pronto a colar nos comentários. <strong>Sem truques: ou sabes, ou é previsão.</strong>
+      </p>
+
+      <section class="card" aria-label="Quiz">
+        <!-- perguntas -->
+        <div id="quiz">
+          <div class="meta">
+            <span id="progress-label">Pergunta 1 de 5</span>
+            <span class="score-live" id="score-live">Pontos: 0</span>
+          </div>
+          <div class="bar" role="progressbar" aria-label="Progresso do quiz" aria-valuemin="0" aria-valuemax="5" aria-valuenow="0" id="bar">
+            <div id="bar-fill"></div>
+          </div>
+          <p class="topic" id="topic"></p>
+          <h2 class="question" id="question"></h2>
+          <div class="options" id="options"></div>
+          <div class="feedback" id="feedback" aria-live="polite">
+            <p class="verdict" id="verdict"></p>
+            <p id="explanation"></p>
+          </div>
+          <div class="actions">
+            <button type="button" class="btn" id="next" hidden>Seguinte</button>
+          </div>
+        </div>
+
+        <!-- resultado -->
+        <div class="result" id="result">
+          <p class="topic">O teu resultado</p>
+          <div class="big-score">
+            <span class="num" id="final-num">0</span>
+            <span class="of">/ 5</span>
+          </div>
+          <div class="dots" id="dots" aria-hidden="true"></div>
+          <h2 class="result-title" id="result-title"></h2>
+          <p class="result-text" id="result-text"></p>
+
+          <div class="share-box">
+            <label for="share-text">Cola isto nos comentários:</label>
+            <textarea id="share-text" readonly></textarea>
+            <div class="actions">
+              <button type="button" class="btn" id="copy">Copiar texto</button>
+              <span class="copied" id="copied" role="status">Copiado. Agora cola onde quiseres.</span>
+              <button type="button" class="btn ghost" id="restart">Jogar outra vez</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="article-cta">
+        <p class="topic">Para ires mais fundo</p>
+        <h2>«A Singularidade Chegou?»</h2>
+        <p>
+          Uma máquina tirou ouro nas Olimpíadas de Matemática e ajuda a testar
+          conjecturas. O ciclo que se melhora a si próprio continua por
+          demonstrar. O artigo separa, facto a facto, o que já chegou do que
+          ainda é previsão com boa fotografia.
+        </p>
+        <a class="btn" href="https://cardinalarte-oss.github.io/multiverso-blog/artigo/a-singularidade-chegou/">Ler o artigo</a>
+      </section>
+
+      <footer>
+        <span>Multiverso — divulgação científica em português.</span>
+        <a href="https://cardinalarte-oss.github.io/multiverso-blog/">Ir para o site</a>
+      </footer>
+    </main>
+
+    <script>
+      var QUIZ_URL = "https://cardinalarte-oss.github.io/multiverso-blog/quiz/singularidade/";
+
+      var QUESTIONS = [
+        {
+          topic: "IA no dia a dia",
+          question: "Pedes a um assistente de IA para te escrever um email e ele acerta no tom. O que aconteceu, exactamente?",
+          options: [
+            "A máquina percebeu o que sentias e escreveu como uma pessoa.",
+            "A máquina gerou o texto mais provável a partir de padrões que aprendeu — sem perceber nada.",
+            "A máquina foi buscar esse email exacto a uma base de dados de emails.",
+            "A máquina decidiu, por vontade própria, ajudar-te."
+          ],
+          correct: 1,
+          explanation: "Estes modelos prevêem texto plausível a partir de padrões. Acertar no tom não é perceber: é estatística bem treinada. Útil, sim. Consciência, não está demonstrado."
+        },
+        {
+          topic: "Matemática",
+          question: "Nas Olimpíadas Internacionais de Matemática de 2025, um modelo de IA resolveu cinco dos seis problemas, dentro do tempo da prova. Quantos pontos fez?",
+          options: [
+            "18 em 42 — nível de participação honrosa.",
+            "28 em 42 — nível de medalha de prata.",
+            "35 em 42 — nível de medalha de ouro.",
+            "42 em 42 — prova perfeita."
+          ],
+          correct: 2,
+          explanation: "35 em 42, nível de medalha de ouro, a ler o enunciado em linguagem normal e a escrever a prova em linguagem normal. As respostas foram corrigidas e certificadas pelos coordenadores das Olimpíadas, com os mesmos critérios dos alunos."
+        },
+        {
+          topic: "Matemática",
+          question: "O AlphaEvolve, da DeepMind, fez o quê em 2025?",
+          options: [
+            "Ganhou um jogo de tabuleiro contra o campeão do mundo.",
+            "Melhorou construções matemáticas conhecidas em problemas que estavam abertos.",
+            "Escreveu um romance que passou por humano.",
+            "Substituiu os matemáticos nas universidades."
+          ],
+          correct: 1,
+          explanation: "O AlphaEvolve melhorou construções matemáticas conhecidas em problemas abertos. Prova matemática ou está certa ou está errada — aqui não há fingimento que resulte. A IA entrou na matemática a sério."
+        },
+        {
+          topic: "Auto-aperfeiçoamento",
+          question: "Na versão clássica, a singularidade é um ciclo. Qual?",
+          options: [
+            "A IA fica mais barata todos os anos até ser gratuita.",
+            "Uma IA ao nível humano ajuda a construir a IA seguinte, melhor, que constrói a seguinte — e a curva dispara.",
+            "Os humanos deixam de usar computadores e voltam ao papel.",
+            "A IA aprende sozinha a desligar-se quando está cansada."
+          ],
+          correct: 1,
+          explanation: "É esse o ciclo: cada geração constrói a próxima, mais capaz, até o futuro deixar de ser previsível. Repara: isto continua por demonstrar. Cada salto tem custado mais computação e mais energia, e energia não se decreta."
+        },
+        {
+          topic: "Previsões com data",
+          question: "Ben Goertzel aponta a IA ao nível humano para quando?",
+          options: [
+            "Já chegou e está demonstrado.",
+            "Entre 2027 e 2030.",
+            "Por volta de 2045.",
+            "Nunca — é impossível por princípio."
+          ],
+          correct: 1,
+          explanation: "Goertzel diz entre 2027 e 2030. Os 2045 são de Ray Kurzweil, que mantém há vinte anos a mesma data para a singularidade. Uma data repetida durante vinte anos continua a ser um palpite, por muito consistente que seja quem a repete."
+        }
+      ];
+
+      var RESULTS = [
+        {
+          min: 5,
+          title: "Teste da palavra: passaste.",
+          text: "Separaste o que já chegou — matemática corrigida e assinada — do que ainda é previsão com data. É exactamente a distinção que os títulos costumam esconder."
+        },
+        {
+          min: 3,
+          title: "Quase lá. Falta-te um facto ou dois.",
+          text: "Já distingues boa parte do que chegou do que é palpite, mas ainda há datas e resultados a trocar. O artigo arruma isso em poucos minutos de leitura."
+        },
+        {
+          min: 0,
+          title: "O título ganhou-te desta vez.",
+          text: "Sem vergonha: «a singularidade chegou» é uma frase feita para não ser testada. Lê o artigo, volta ao quiz e vê a pontuação subir."
+        }
+      ];
+
+      var current = 0;
+      var score = 0;
+      var answers = [];
+
+      var el = {
+        quiz: document.getElementById("quiz"),
+        result: document.getElementById("result"),
+        progressLabel: document.getElementById("progress-label"),
+        scoreLive: document.getElementById("score-live"),
+        bar: document.getElementById("bar"),
+        barFill: document.getElementById("bar-fill"),
+        topic: document.getElementById("topic"),
+        question: document.getElementById("question"),
+        options: document.getElementById("options"),
+        feedback: document.getElementById("feedback"),
+        verdict: document.getElementById("verdict"),
+        explanation: document.getElementById("explanation"),
+        next: document.getElementById("next"),
+        finalNum: document.getElementById("final-num"),
+        dots: document.getElementById("dots"),
+        resultTitle: document.getElementById("result-title"),
+        resultText: document.getElementById("result-text"),
+        shareText: document.getElementById("share-text"),
+        copy: document.getElementById("copy"),
+        copied: document.getElementById("copied"),
+        restart: document.getElementById("restart")
+      };
+
+      var LETTERS = ["A", "B", "C", "D"];
+
+      function renderQuestion() {
+        var q = QUESTIONS[current];
+        el.progressLabel.textContent = "Pergunta " + (current + 1) + " de " + QUESTIONS.length;
+        el.scoreLive.textContent = "Pontos: " + score;
+        el.bar.setAttribute("aria-valuenow", String(current));
+        el.barFill.style.width = (current / QUESTIONS.length * 100) + "%";
+        el.topic.textContent = q.topic;
+        el.question.textContent = q.question;
+        el.feedback.className = "feedback";
+        el.next.hidden = true;
+        el.options.innerHTML = "";
+        q.options.forEach(function (text, i) {
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "option";
+          var letter = document.createElement("span");
+          letter.className = "letter";
+          letter.textContent = LETTERS[i];
+          var label = document.createElement("span");
+          label.textContent = text;
+          btn.appendChild(letter);
+          btn.appendChild(label);
+          btn.addEventListener("click", function () { answer(i); });
+          el.options.appendChild(btn);
+        });
+      }
+
+      function answer(chosen) {
+        var q = QUESTIONS[current];
+        var hit = chosen === q.correct;
+        answers.push(hit);
+        if (hit) score += 1;
+
+        var buttons = el.options.querySelectorAll(".option");
+        buttons.forEach(function (btn, i) {
+          btn.disabled = true;
+          if (i === q.correct) btn.classList.add("correct");
+          else if (i === chosen) btn.classList.add("wrong");
+        });
+
+        el.scoreLive.textContent = "Pontos: " + score;
+        el.bar.setAttribute("aria-valuenow", String(current + 1));
+        el.barFill.style.width = ((current + 1) / QUESTIONS.length * 100) + "%";
+        el.verdict.textContent = hit ? "Certo." : "Errado. A resposta certa está a verde.";
+        el.explanation.textContent = q.explanation;
+        el.feedback.className = "feedback show " + (hit ? "good" : "bad");
+        el.next.textContent = current === QUESTIONS.length - 1 ? "Ver o meu resultado" : "Seguinte";
+        el.next.hidden = false;
+        el.next.focus();
+      }
+
+      function showResult() {
+        el.quiz.style.display = "none";
+        el.result.classList.add("show");
+        el.finalNum.textContent = String(score);
+
+        el.dots.innerHTML = "";
+        answers.forEach(function (hit) {
+          var d = document.createElement("span");
+          d.className = hit ? "hit" : "miss";
+          el.dots.appendChild(d);
+        });
+
+        var tier = RESULTS[RESULTS.length - 1];
+        for (var i = 0; i < RESULTS.length; i++) {
+          if (score >= RESULTS[i].min) { tier = RESULTS[i]; break; }
+        }
+        el.resultTitle.textContent = tier.title;
+        el.resultText.textContent = tier.text;
+
+        el.shareText.value =
+          "Fiz o quiz «A singularidade já chegou a tua casa?» do Multiverso e tive " +
+          score + "/" + QUESTIONS.length +
+          ". E tu: separas o que já chegou do que ainda é previsão? " + QUIZ_URL;
+        el.copied.classList.remove("show");
+        document.querySelector(".card").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      el.next.addEventListener("click", function () {
+        if (current < QUESTIONS.length - 1) {
+          current += 1;
+          renderQuestion();
+          el.question.scrollIntoView({ behavior: "smooth", block: "center" });
+        } else {
+          showResult();
+        }
+      });
+
+      el.copy.addEventListener("click", function () {
+        function done() { el.copied.classList.add("show"); }
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(el.shareText.value).then(done, function () {
+            el.shareText.select();
+            document.execCommand("copy");
+            done();
+          });
+        } else {
+          el.shareText.select();
+          document.execCommand("copy");
+          done();
+        }
+      });
+
+      el.restart.addEventListener("click", function () {
+        current = 0;
+        score = 0;
+        answers = [];
+        el.result.classList.remove("show");
+        el.quiz.style.display = "";
+        renderQuestion();
+        el.quiz.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+
+      renderQuestion();
+    </script>
+  <section class="mvcont"><p><strong>Continuar em Singularidade da IA</strong></p><ul><li><a href="../../artigo/a-singularidade-chegou/">A Singularidade Chegou?</a></li><li><a href="../../artigo/serie-b-quem-responde-quando-a-maquina-erra/">Série B — Quem Responde Quando a Máquina Erra?</a></li><li><a href="../../artigo/serie-b-quem-manda-na-ia/">Série B — Quem Manda na IA</a></li></ul><p><a href="../../singularidade-ia/">Ver todos em Singularidade da IA →</a></p></section><footer class="mvfoot"><nav aria-label="Mapa do site"><a href="../../comeca-aqui/">Começa Aqui</a><a href="../../laboratorio/">Laboratório</a><a href="../../ceu-esta-noite/">Céu Esta Noite</a><a href="../../exoplanetas/">Exoplanetas</a><a href="../../ciencia-cidada/">Ciência Cidadã</a><a href="../../astrofisica-planetaria/">Astrofísica Planetária</a><a href="../../singularidade-ia/">Singularidade da IA</a><a href="../../porque-sim/">Porque Sim Não É Resposta</a><a href="../../geral/">Outros artigos</a></nav><p>Multiverso · divulgação científica por Dário Cardina</p></footer></body>
+</html>
